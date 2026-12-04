@@ -52,6 +52,7 @@ final readonly class SapiRequestFactory
         }
 
         // Add protocol
+        /** @psalm-suppress RiskyTruthyFalsyComparison The server param is untyped; empty() is the intended check. */
         $protocol = !empty($_SERVER['SERVER_PROTOCOL'])
             ? \str_replace('HTTP/', '', $_SERVER['SERVER_PROTOCOL'])
             : '1.1';
@@ -100,6 +101,7 @@ final readonly class SapiRequestFactory
     {
         $uri = $this->uriFactory->createUri();
 
+        /** @psalm-suppress RiskyTruthyFalsyComparison The server param is untyped; empty() is the intended check. */
         if (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') {
             $uri = $uri->withScheme('https');
         } else {

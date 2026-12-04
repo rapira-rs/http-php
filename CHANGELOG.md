@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.7](https://github.com/rapira-rs/sdk-php/compare/http-0.1.6...http-0.1.7) (2026-12-04)
+
+
+### Features
+
+* require rapira/contract ^0.10 ([0fc3044](https://github.com/rapira-rs/sdk-php/commit/0fc304438f0f13ab621ec9bf8f39055e37de1e17))
+
+
+### Documentation
+
+* **http:** add the logo and badges to the README ([7f805a4](https://github.com/rapira-rs/sdk-php/commit/7f805a40c9988029557b05685948cfefec98e172))
+
 ## [0.1.6](https://github.com/rapira-rs/sdk-php/compare/http-0.1.5...http-0.1.6) (2026-10-08)
 
 
